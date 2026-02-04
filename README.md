@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**JPMenezzes/JPMenezzes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo **João Pedro Menezes**, sou **Desenvolvedor Backend** com forte atuação em **modelagem e arquitetura de sistemas**.
 
-Here are some ideas to get you started:
+Atuo majoritariamente no desenvolvimento backend utilizando **Java**, com frameworks como **Spring** e **Quarkus**, além de possuir experiência prática com **Linux em ambientes de servidor**, realizando deploy e manutenção de aplicações em produção.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho também experiência em **Design Gráfico**, o que me permite criar interfaces e representações visuais que auxiliam no processo de abstração, modelagem e tomada de decisões técnicas no backend dos sistemas que desenvolvo.
+
+Ao longo da minha trajetória, já modelei e desenvolvi sistemas utilizados no setor público, contribuindo para a melhoria de processos e para o monitoramento de recursos públicos.
+
+### Curiosidades
+- Entusiasta de **computadores gamers**
+- Realizo **manutenção de computadores** para amigos
+- Hobbies: **videogames**, **animes** e **academia**
